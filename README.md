@@ -13,7 +13,7 @@ Currently building production voice AI at [HireFinn](https://hirefinn.ai): real-
 
 ### Stack
 
-| | |
+| Area | Tools |
 | --- | --- |
 | **Backend** | Go, Python, Node.js, Express, Django |
 | **Frontend** | TypeScript, React, Next.js |
