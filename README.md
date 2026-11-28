@@ -28,4 +28,4 @@ Currently building production voice AI at [HireFinn](https://hirefinn.ai): real-
 
 ### Contact
 
-[LinkedIn](https://linkedin.com/in/utkarsh-gual) · [hirefinn.ai](https://hirefinn.ai)
+[LinkedIn](https://linkedin.com/in/utkarsh-gual)
